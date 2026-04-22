@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "e2e-driving-world-model-lab"
+version = "0.1.0"
+description = "Starter PyTorch lab for end-to-end driving with latent world models."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "PyYAML>=6.0", "torch>=2.2", "pytest>=8.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
